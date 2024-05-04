@@ -160,6 +160,7 @@
 # Data Breaches
 * [Leak Peek](leakpeek.com)
 * [IntelligenceX](intelx.io)
+* [WhiteIntel](whiteintel.io)
 * [haveibeenpwned](haveibeenpwned.com)
 * [Dehashed](dehashed.com)
 * [Cybernews](https://cybernews.com/personal-data-leak-check/)

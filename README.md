@@ -137,6 +137,7 @@
 * [nameevine](https://namevine.com/)
 * [whatismyname](https://whatsmyname.app/)
 * [Sherlock](https://github.com/sherlock-project/sherlock)
+* [UserSearch](https://usersearch.com/) - Username, email and phone research with premium OSINT data from multiple providers in one platform. Some username checks need no account; full access requires an account and premium data is paid.
 * [analyzedid](https://analyzeid.com/username/)
 * [DigitalFootPrintCheck](https://digitalfootprintcheck.com/free-checker.html)
 * [idcrawl](https://www.idcrawl.com/username)
